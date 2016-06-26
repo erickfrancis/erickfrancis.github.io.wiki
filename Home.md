@@ -1,1 +1,1 @@
-Welcome to the erickfrancis.github.io wiki!
+Welcome to the erickfrancis.github.io wiki
